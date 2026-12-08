@@ -1,3 +1,11 @@
+---
+layout: default
+title: How I Made My Cardboard Letter E
+description: Sketches, steps and haiku drafts behind a capital E made from a torn face cream box.
+image: /letterform-haiku/img/letterform-e-preview.png
+image_alt: A capital E made from a tall cardboard box with three torn strips as its arms.
+---
+
 # How I Made This Letterform
 
 ## From box to letter
