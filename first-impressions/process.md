@@ -32,10 +32,6 @@ I started with notes in Czech about where I come from, what I do, my current pro
 
 The biggest change was in the section about my current project. My first draft only said that I'm redesigning a restaurant brand. In the final version I explain why: their old look was dull, and I want to show that healthy food doesn't have to be boring.
 
-## Introductions I studied
-
-- [Designer's name](link): words that made me want to learn more: …
-- [Designer's name](link): words that made me want to learn more: …
 
 ## How I used AI
 
